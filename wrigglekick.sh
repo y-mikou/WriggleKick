@@ -2199,7 +2199,7 @@
     ######################################
     #バックアップ作成
     ######################################
-    makeBackupActionList=('e' 'd' 'i' 'ie' 'ml' 'mr' 'md' 'mu' 'gml' 'gmr' 'gmu' 'gmd' 'mt' 'gmt' 'c' 's' 'cp')
+    makeBackupActionList=('e' 'e2' 'd' 'gd' 'i' 'ie' 'ml' 'mr' 'md' 'mu' 'gml' 'gmr' 'gmu' 'gmd' 'mt' 'gmt' 'c' 's' 'cp')
     if arrayContains "${action}" "${makeBackupActionList[@]}"; then
       makeBackup
     fi
